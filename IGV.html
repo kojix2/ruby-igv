@@ -6,7 +6,7 @@
 <title>
   Class: IGV
   
-    &mdash; Documentation by YARD 0.9.44
+    &mdash; Documentation by YARD 0.9.49
   
 </title>
 
@@ -415,7 +415,7 @@ Provides a Ruby interface to control IGV via its batch command protocol.</p>
         <li class="public ">
   <span class="summary_signature">
     
-      <a href="#color_by-instance_method" title="#color_by (instance method)">#<strong>color_by</strong>(option, tag)  &#x21d2; String </a>
+      <a href="#color_by-instance_method" title="#color_by (instance method)">#<strong>color_by</strong>(option, tag = nil)  &#x21d2; String </a>
     
 
     
@@ -595,7 +595,7 @@ Provides a Ruby interface to control IGV via its batch command protocol.</p>
         <li class="public ">
   <span class="summary_signature">
     
-      <a href="#group-instance_method" title="#group (instance method)">#<strong>group</strong>(option, tag)  &#x21d2; String </a>
+      <a href="#group-instance_method" title="#group (instance method)">#<strong>group</strong>(option, tag = nil)  &#x21d2; String </a>
     
 
     
@@ -2131,7 +2131,7 @@ This method accepts a block.</p>
       <div class="method_details ">
   <h3 class="signature " id="color_by-instance_method">
   
-    #<strong>color_by</strong>(option, tag)  &#x21d2; <tt>String</tt> 
+    #<strong>color_by</strong>(option, tag = nil)  &#x21d2; <tt>String</tt> 
   
 
   
@@ -2184,6 +2184,8 @@ This method accepts a block.</p>
         <span class='type'>(<tt>String</tt>, <tt>nil</tt>)</span>
       
       
+        <em class="default">(defaults to: <tt>nil</tt>)</em>
+      
       
         &mdash;
         <div class='inline'><p>Tag name (required for option &quot;TAG&quot;).</p></div>
@@ -2222,7 +2224,7 @@ This method accepts a block.</p>
     <td>
       <pre class="code"><span class="info file"># File 'lib/igv.rb', line 562</span>
 
-<span class='kw'>def</span> <span class='id identifier rubyid_color_by'>color_by</span><span class='lparen'>(</span><span class='id identifier rubyid_option'>option</span><span class='comma'>,</span> <span class='id identifier rubyid_tag'>tag</span><span class='rparen'>)</span>
+<span class='kw'>def</span> <span class='id identifier rubyid_color_by'>color_by</span><span class='lparen'>(</span><span class='id identifier rubyid_option'>option</span><span class='comma'>,</span> <span class='id identifier rubyid_tag'>tag</span> <span class='op'>=</span> <span class='kw'>nil</span><span class='rparen'>)</span>
   <span class='id identifier rubyid_send'>send</span> <span class='symbol'>:colorBy</span><span class='comma'>,</span> <span class='id identifier rubyid_option'>option</span><span class='comma'>,</span> <span class='id identifier rubyid_tag'>tag</span>
 <span class='kw'>end</span></pre>
     </td>
@@ -2830,7 +2832,7 @@ This method accepts a block.</p>
       <div class="method_details ">
   <h3 class="signature " id="group-instance_method">
   
-    #<strong>group</strong>(option, tag)  &#x21d2; <tt>String</tt> 
+    #<strong>group</strong>(option, tag = nil)  &#x21d2; <tt>String</tt> 
   
 
   
@@ -2883,6 +2885,8 @@ This method accepts a block.</p>
         <span class='type'>(<tt>String</tt>, <tt>nil</tt>)</span>
       
       
+        <em class="default">(defaults to: <tt>nil</tt>)</em>
+      
       
         &mdash;
         <div class='inline'><p>Tag name or position (required for option &quot;TAG&quot;).</p></div>
@@ -2921,7 +2925,7 @@ This method accepts a block.</p>
     <td>
       <pre class="code"><span class="info file"># File 'lib/igv.rb', line 575</span>
 
-<span class='kw'>def</span> <span class='id identifier rubyid_group'>group</span><span class='lparen'>(</span><span class='id identifier rubyid_option'>option</span><span class='comma'>,</span> <span class='id identifier rubyid_tag'>tag</span><span class='rparen'>)</span>
+<span class='kw'>def</span> <span class='id identifier rubyid_group'>group</span><span class='lparen'>(</span><span class='id identifier rubyid_option'>option</span><span class='comma'>,</span> <span class='id identifier rubyid_tag'>tag</span> <span class='op'>=</span> <span class='kw'>nil</span><span class='rparen'>)</span>
   <span class='id identifier rubyid_send'>send</span> <span class='symbol'>:group</span><span class='comma'>,</span> <span class='id identifier rubyid_option'>option</span><span class='comma'>,</span> <span class='id identifier rubyid_tag'>tag</span>
 <span class='kw'>end</span></pre>
     </td>
@@ -5494,9 +5498,9 @@ Passing a path might work, but is not recommended.</p></div>
 </div>
 
       <div id="footer">
-  Generated on Fri Jun 19 00:30:39 2026 by
+  Generated on Sun Dec 27 05:33:50 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.44 (ruby-4.0.5).
+  0.9.49 (ruby-4.1.0).
 </div>
 
     </div>
